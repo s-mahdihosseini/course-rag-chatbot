@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local vector database and bot state. Rebuild these on each deployment.
+chroma_db/
+*.sqlite
+*.sqlite3
+ingest_report.csv
+
+# Keep the documents folder shape, but do not publish private course material.
+documents/*
+!documents/README.md
+
+# Logs and local runtime files.
+*.log
+nohup.out

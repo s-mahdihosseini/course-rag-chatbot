@@ -1,0 +1,15 @@
+# Platform integrations
+slack-bolt==1.21.2
+requests==2.32.3
+
+# AI provider
+anthropic==0.39.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# RAG and document ingestion
+chromadb==0.5.23
+pypdf==5.1.0
+beautifulsoup4==4.12.3
+sentence-transformers==3.3.1

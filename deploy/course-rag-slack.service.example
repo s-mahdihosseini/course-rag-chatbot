@@ -1,0 +1,15 @@
+[Unit]
+Description=Course RAG Bot for Slack
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/course-rag-chatbot
+ExecStart=/opt/course-rag-chatbot/.venv/bin/python bot_slack.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
